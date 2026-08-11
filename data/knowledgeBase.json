@@ -1,0 +1,165 @@
+[
+  {
+    "id": "kb_tomato_early_blight",
+    "crop": "tomato",
+    "issueName": "Early Blight (Alternaria solani)",
+    "localizedNames": {
+      "en": "Tomato Early Blight",
+      "hi": "टमाटर की अगेती झुलसा (अर्ली ब्लाइट)",
+      "te": "టమాటా ఆకు మచ్చ తెగులు (అర్లీ బ్లైట్)",
+      "ta": "தக்காளி முன் இலை கருகல் நோய்"
+    },
+    "symptoms": [
+      "Concentric ring dark spots on older leaves",
+      "Yellow halos around brown leaf spots",
+      "Lower leaves wilting and turning brown"
+    ],
+    "treatmentCategories": [
+      {
+        "type": "Organic / Preventive",
+        "steps": [
+          "Prune and remove infected lower leaves immediately and dispose away from the field.",
+          "Apply Neem leaf extract (5%) or Neem oil spray (3ml per liter of water) early morning."
+        ]
+      },
+      {
+        "type": "Standard Recommended",
+        "steps": [
+          "Apply Mancozeb 75% WP @ 2g/liter of water or Copper Oxychloride 50% WP @ 3g/liter.",
+          "Ensure thorough coverage on both top and bottom sides of leaves."
+        ]
+      }
+    ],
+    "weatherConstraints": {
+      "rainFreeHoursRequired": 4,
+      "maxWindSpeedKmh": 18,
+      "humidityThresholdPercent": 85,
+      "idealTimeOfDay": "Early Morning (6 AM - 10 AM) or Late Afternoon (4 PM - 6 PM)"
+    },
+    "safetyNotes": [
+      "Do not spray during peak sunlight hours to prevent foliage burn.",
+      "Wear protective mask and gloves while handling sprays.",
+      "Maintain a 7-day pre-harvest interval after chemical application."
+    ],
+    "source": "ICAR-Indian Institute of Horticultural Research (IIHR) Extension Bulletin",
+    "requiresExpertConfirmation": false
+  },
+  {
+    "id": "kb_tomato_late_blight",
+    "crop": "tomato",
+    "issueName": "Late Blight (Phytophthora infestans)",
+    "localizedNames": {
+      "en": "Tomato Late Blight",
+      "hi": "टमाटर की पछैती झुलसा (लेट ब्लाइट)",
+      "te": "టమాటా లేట్ బ్లైట్ (నల్ల ఆకు మచ్చలు)",
+      "ta": "தக்காளி பின் இலை கருகல் நோய்"
+    },
+    "symptoms": [
+      "Water-soaked dark lesions on leaf tips and margins",
+      "White fungal growth under leaves during high humidity",
+      "Rapid browning and collapse of foliage"
+    ],
+    "treatmentCategories": [
+      {
+        "type": "Immediate Action",
+        "steps": [
+          "Destroy heavily infected plants to stop rapid air-borne spore transmission.",
+          "Improve row spacing and ventilation in the field."
+        ]
+      },
+      {
+        "type": "Standard Recommended",
+        "steps": [
+          "Apply Metalaxyl 8% + Mancozeb 64% WP @ 2g/liter of water.",
+          "Repeat spray after 7-10 days if humid cool weather persists."
+        ]
+      }
+    ],
+    "weatherConstraints": {
+      "rainFreeHoursRequired": 6,
+      "maxWindSpeedKmh": 15,
+      "humidityThresholdPercent": 90,
+      "idealTimeOfDay": "Morning after dew dries"
+    },
+    "safetyNotes": [
+      "Late blight spreads rapidly in cool wet weather; act immediately when rain clears.",
+      "Dispose infected debris by burning or deep burial."
+    ],
+    "source": "State Agricultural University Extension Guidelines",
+    "requiresExpertConfirmation": false
+  },
+  {
+    "id": "kb_rice_blast",
+    "crop": "rice",
+    "issueName": "Rice Blast (Magnaporthe oryzae)",
+    "localizedNames": {
+      "en": "Rice Leaf Blast",
+      "hi": "धान का ब्लास्ट (अंगमारी) रोग",
+      "te": "వరి అగ్గి తెగులు (బ్లాస్ట్)",
+      "ta": "நெல்லின் குலை நோய் (Leaf Blast)"
+    },
+    "symptoms": [
+      "Spindle-shaped / diamond-shaped spots with gray centers and brown margins",
+      "Lesions enlarging and coalescing to cause leaf drying",
+      "Neck rot or node discoloration near head emergence"
+    ],
+    "treatmentCategories": [
+      {
+        "type": "Standard Recommended",
+        "steps": [
+          "Apply Tricyclazole 75% WP @ 0.6g/liter of water OR Isoprothiolane 40% EC @ 1.5ml/liter.",
+          "Avoid excessive nitrogen fertilizer application during peak disease phase."
+        ]
+      }
+    ],
+    "weatherConstraints": {
+      "rainFreeHoursRequired": 4,
+      "maxWindSpeedKmh": 20,
+      "humidityThresholdPercent": 80,
+      "idealTimeOfDay": "Morning or evening"
+    },
+    "safetyNotes": [
+      "Drain excess standing water temporarily if field is flooded.",
+      "Keep field borders clear of wild host grasses."
+    ],
+    "source": "ICAR-National Rice Research Institute (NRRI)",
+    "requiresExpertConfirmation": false
+  },
+  {
+    "id": "kb_nutrient_deficiency",
+    "crop": "general",
+    "issueName": "Nitrogen / General Nutrient Deficiency",
+    "localizedNames": {
+      "en": "Nitrogen / Leaf Yellowing Deficiency",
+      "hi": "नाइट्रोजन / पोषक तत्वों की कमी",
+      "te": "నత్రజని / పోషకాల లోపం (ఆకులు పసుపు రంగులోకి మారడం)",
+      "ta": "நைட்ரஜன் / சத்து குறைபாடு"
+    },
+    "symptoms": [
+      "Uniform yellowing starting from older lower leaves",
+      "Stunted plant growth and thin stems",
+      "No dark fungal spots or water-soaked lesions"
+    ],
+    "treatmentCategories": [
+      {
+        "type": "Nutrient Management",
+        "steps": [
+          "Apply foliar spray of Urea 1-2% solution (10-20g per liter of water) or 19:19:19 NPK solution.",
+          "Ensure adequate soil moisture before top-dressing with nitrogenous fertilizers."
+        ]
+      }
+    ],
+    "weatherConstraints": {
+      "rainFreeHoursRequired": 3,
+      "maxWindSpeedKmh": 25,
+      "humidityThresholdPercent": 70,
+      "idealTimeOfDay": "Morning or late afternoon"
+    },
+    "safetyNotes": [
+      "Do not apply heavy urea in dry soil without irrigation.",
+      "Follow recommended dosages to avoid leaf burn."
+    ],
+    "source": "ICAR-Indian Agricultural Research Institute",
+    "requiresExpertConfirmation": false
+  }
+]
